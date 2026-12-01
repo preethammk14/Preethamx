@@ -1,0 +1,166 @@
+﻿[36mvite v8.4.0 [32mbuilding client environment for production...[36m[39m
+transforming...
+Γ£ô 2642 modules transformed.
+node : [33m[lightningcss minify] 
+Unknown at rule: @theme
+At line:1 char:1
++ node node_modules/vite/bin/vite.js 
+build 2>&1 | Out-File -FilePath bu ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~
+    + CategoryInfo          : NotSpeci 
+   fied: ([33m[lightning...at rule:   
+  @theme:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCo 
+   mmandError
+ 
+2  |  
+3  |  @layer theme {
+4  |    @theme default {
+   |          ^
+5  |      --font-sans:
+6  |        -apple-system, 
+BlinkMacSystemFont, "Segoe UI", 
+Roboto, "Helvetica Neue",[39m
+[33m[lightningcss minify] Unknown at 
+rule: @theme
+523 |  
+524 |    /* Deprecated */
+525 |    @theme default inline 
+reference {
+    |          ^
+526 |      --blur: 8px;
+527 |      --shadow: 0 1px 3px 0 rgb(0 
+0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 
+0.1);[39m
+[33m[lightningcss minify] Unknown at 
+rule: @tailwind
+947 |  
+948 |  @layer utilities {
+949 |    @tailwind utilities;
+    |             ^
+950 |  }
+951 |  [39m
+[33m[lightningcss minify] Unknown at 
+rule: @theme
+950 |  }
+951 |  
+952 |  @theme {
+    |        ^
+953 |    --font-sans: 'Space Grotesk', 
+'Inter', system-ui, sans-serif;
+954 |    --font-mono: 'JetBrains 
+Mono', 'Fira Code', monospace;[39m
+rendering chunks...
+[31mΓ£ù[39m Build failed in 571ms
+[31merror during build:
+[31mBuild failed with 7 errors:
+
+[MISSING_EXPORT] "Github" is not 
+exported by "node_modules/lucide-react/
+dist/esm/lucide-react.mjs".
+   Γò¡ΓöÇ[ 
+src/components/Hero.tsx:3:10 ]
+   Γöé
+ 3 Γöé import { Github, Linkedin, 
+Mail, ChevronDown, Sparkles, Code2, 
+Terminal, Cpu, Download } from 
+"lucide-react";
+   Γöé          ΓöÇΓöÇΓöÇΓö¼ΓöÇΓöÇ  
+   Γöé             Γò░ΓöÇΓöÇΓöÇΓöÇ 
+Missing export
+ΓöÇΓöÇΓöÇΓò»
+
+[MISSING_EXPORT] "Linkedin" is not 
+exported by "node_modules/lucide-react/
+dist/esm/lucide-react.mjs".
+   Γò¡ΓöÇ[ 
+src/components/Hero.tsx:3:18 ]
+   Γöé
+ 3 Γöé import { Github, Linkedin, 
+Mail, ChevronDown, Sparkles, Code2, 
+Terminal, Cpu, Download } from 
+"lucide-react";
+   Γöé                  
+ΓöÇΓöÇΓöÇΓöÇΓö¼ΓöÇΓöÇΓöÇ  
+   Γöé                      
+Γò░ΓöÇΓöÇΓöÇΓöÇΓöÇ Missing export
+ΓöÇΓöÇΓöÇΓò»
+
+[MISSING_EXPORT] "Github" is not 
+exported by "node_modules/lucide-react/
+dist/esm/lucide-react.mjs".
+   Γò¡ΓöÇ[ 
+src/components/Projects.tsx:3:24 ]
+   Γöé
+ 3 Γöé import { ExternalLink, Github, 
+X, Zap, ShoppingCart, Globe, Coffee, 
+Activity, FlaskConical } from 
+"lucide-react";
+   Γöé                        
+ΓöÇΓöÇΓöÇΓö¼ΓöÇΓöÇ  
+   Γöé                           
+Γò░ΓöÇΓöÇΓöÇΓöÇ Missing export
+ΓöÇΓöÇΓöÇΓò»
+
+[MISSING_EXPORT] "Github" is not 
+exported by "node_modules/lucide-react/
+dist/esm/lucide-react.mjs".
+   Γò¡ΓöÇ[ 
+src/components/Contact.tsx:3:10 ]
+   Γöé
+ 3 Γöé import { Github, Linkedin, 
+Mail, Send, AlertCircle } from 
+"lucide-react";
+   Γöé          ΓöÇΓöÇΓöÇΓö¼ΓöÇΓöÇ  
+   Γöé             Γò░ΓöÇΓöÇΓöÇΓöÇ 
+Missing export
+ΓöÇΓöÇΓöÇΓò»
+
+[MISSING_EXPORT] "Linkedin" is not 
+exported by "node_modules/lucide-react/
+dist/esm/lucide-react.mjs".
+   Γò¡ΓöÇ[ 
+src/components/Contact.tsx:3:18 ]
+   Γöé
+ 3 Γöé import { Github, Linkedin, 
+Mail, Send, AlertCircle } from 
+"lucide-react";
+   Γöé                  
+ΓöÇΓöÇΓöÇΓöÇΓö¼ΓöÇΓöÇΓöÇ  
+   Γöé                      
+Γò░ΓöÇΓöÇΓöÇΓöÇΓöÇ Missing export
+ΓöÇΓöÇΓöÇΓò»
+
+...[31m
+    at 
+aggregateBindingErrorsIntoJsError (file
+:///C:/Users/priya/OneDrive/Desktop/Por
+tfolio/node_modules/rolldown/dist/share
+d/error-z4CTM_u3.mjs:110:18)
+    at unwrapBindingResult (file:///C:/
+Users/priya/OneDrive/Desktop/Portfolio/
+node_modules/rolldown/dist/shared/error
+-z4CTM_u3.mjs:78:128)
+    at #build (file:///C:/Users/priya/O
+neDrive/Desktop/Portfolio/node_modules/
+rolldown/dist/shared/rolldown-CiTwiklC.
+mjs:121:26)
+    at async buildEnvironment (file:///
+C:/Users/priya/OneDrive/Desktop/Portfol
+io/node_modules/vite/dist/node/chunks/n
+ode.js:35414:66)
+    at async Object.build (file:///C:/U
+sers/priya/OneDrive/Desktop/Portfolio/n
+ode_modules/vite/dist/node/chunks/node.
+js:35850:19)
+    at async Object.buildApp (file:///C
+:/Users/priya/OneDrive/Desktop/Portfoli
+o/node_modules/vite/dist/node/chunks/no
+de.js:35847:153)
+    at async CAC.<anonymous> (file:///C
+:/Users/priya/OneDrive/Desktop/Portfoli
+o/node_modules/vite/dist/node/cli.js:10
+32:3) {
+  errors: [Getter/Setter]
+}[39m

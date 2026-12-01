@@ -1,0 +1,50 @@
+﻿[36mvite v8.4.0 [32mbuilding client environment for production...[36m[39m
+transforming...
+Γ£ô 2646 modules transformed.
+node : [33m[lightningcss minify] 
+Unknown at rule: @theme
+At line:1 char:1
++ node node_modules/vite/bin/vite.js 
+build 2>&1 | Out-File -FilePath bu ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~
+    + CategoryInfo          : NotSpeci 
+   fied: ([33m[lightning...at rule:   
+  @theme:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCo 
+   mmandError
+ 
+2  |  
+3  |  @layer theme {
+4  |    @theme default {
+   |          ^
+5  |      --font-sans:
+6  |        -apple-system, 
+BlinkMacSystemFont, "Segoe UI", 
+Roboto, "Helvetica Neue",[39m
+[33m[lightningcss minify] Unknown at 
+rule: @theme
+523 |  
+524 |    /* Deprecated */
+525 |    @theme default inline 
+reference {
+    |          ^
+526 |      --blur: 8px;
+527 |      --shadow: 0 1px 3px 0 rgb(0 
+0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 
+0.1);[39m
+[33m[lightningcss minify] Unknown at 
+rule: @tailwind
+947 |  
+948 |  @layer utilities {
+949 |    @tailwind utilities;
+    |             ^
+950 |  }
+951 |  [39m
+rendering chunks...
+computing gzip size...
+dist/index.html                   1.41 kB Γöé gzip:   0.64 kB
+dist/assets/index-D9Y2Re_a.css   26.43 kB Γöé gzip:   7.53 kB
+dist/assets/index-fs8AHtGv.js   459.63 kB Γöé gzip: 142.21 kB
+
+[32mΓ£ô built in 1.27s[39m
